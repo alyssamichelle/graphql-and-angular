@@ -1,6 +1,6 @@
 import {ApolloServer} from "@apollo/server";
 import {startStandaloneServer} from "@apollo/server/standalone";
-import {schemaWithMocks} from "./schema-mocks";
+import {schemaWithMocks} from "./schema-mock";
 
 
 async function startApolloServer() {
